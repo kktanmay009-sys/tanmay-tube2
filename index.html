@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tanmay Tube — Instagram &amp; YouTube Downloader</title>
+<meta name="description" content="Tanmay Tube: download Instagram posts, reels and YouTube videos in all available qualities — 144p to 4K, plus MP3 audio.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo">Tanmay <span>Tube</span></div>
+    <p class="tag">Instagram posts &amp; reels + YouTube videos — every quality, one tap.</p>
+    <div class="badges">
+      <span class="badge"><b>144p → 4K</b> all qualities</span>
+      <span class="badge"><b>MP3</b> audio</span>
+      <span class="badge"><b>No sign-up</b></span>
+      <span class="badge"><b>Fast</b> parallel download</span>
+    </div>
+    <p class="engine-status" id="engineStatus"><span class="dot"></span>Checking engine…</p>
+  </header>
+
+  <div class="search">
+    <div class="row">
+      <input type="url" id="url" placeholder="Paste Instagram or YouTube link here…"
+             autocomplete="off" inputmode="url" aria-label="Instagram or YouTube link">
+      <button class="ghost" id="paste" title="Paste from clipboard">Paste</button>
+      <button class="main" id="go">Fetch</button>
+    </div>
+    <p class="hint" id="hint">Works with youtube.com, youtu.be, Shorts, instagram.com posts, reels &amp; carousels.</p>
+    <div id="error" role="alert"></div>
+  </div>
+
+  <div id="progress">
+    <div class="bar"><i id="barFill"></i></div>
+    <p id="progressText">Preparing…</p>
+  </div>
+
+  <section id="result" aria-live="polite"></section>
+
+  <div class="steps">
+    <div class="step"><b>1 · Copy the link</b>Open the YouTube video or Instagram post/reel and copy its link.</div>
+    <div class="step"><b>2 · Paste &amp; Fetch</b>Tanmay Tube lists every quality the source offers — 144p up to 4K, plus audio.</div>
+    <div class="step"><b>3 · Download</b>Tap a quality. 1080p+ video and audio are merged on the server with no re-encoding, so it stays fast and original quality.</div>
+  </div>
+
+  <footer>
+    Only download content you own or have permission to download. Respect creators' rights and each platform's terms.<br>
+    Tanmay Tube is not affiliated with YouTube, Google, Instagram or Meta.
+  </footer>
+
+</div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Tanmay Tube v2 — Python dependencies
+Flask>=3.0
+gunicorn>=22.0
+# yt-dlp with all default extras (curl-cffi impersonation, yt-dlp-ejs
+# challenge solver components, mutagen, pycryptodomex, websockets)
+yt-dlp[default,curl-cffi]>=2025.5.22
+# Plugin that asks the built-in PO-token provider for YouTube tokens
+bgutil-ytdlp-pot-provider>=1.0

@@ -1,0 +1,14 @@
+# Render Blueprint — optional. Creating the Web Service by hand with the
+# same settings (Docker, Free, Singapore) works exactly the same.
+services:
+  - type: web
+    name: tanmay-tube-v2
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    envVars:
+      # PO-token provider runs inside the container; no setting needed.
+      # Uncomment only if YouTube still bot-checks you (see README):
+      # - key: PROXY_URL
+      #   sync: false
